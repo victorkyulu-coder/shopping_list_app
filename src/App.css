@@ -1,0 +1,28 @@
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family:'Courier New', Courier, monospace
+}
+
+h1 {
+  text-align: center;
+  color: #a71818;
+  margin-bottom: 30px;
+}
+
+.app h2 {
+  text-align: right;
+  margin-top: 20px;
+  color: #3dd87e28;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.grand_total {
+  text-align: right;
+  margin-top: 20px;
+  color: #007bff;
+  font-weight: bold;
+  font-size: 20px;
+}
